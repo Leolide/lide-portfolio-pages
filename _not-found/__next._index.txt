@@ -1,0 +1,8 @@
+1:"$Sreact.fragment"
+2:I[2962,["177","static/chunks/app/layout-0a67afbe9573fe84.js"],"PageTransitionReset"]
+3:I[1944,["177","static/chunks/app/layout-0a67afbe9573fe84.js"],"MotionProvider"]
+4:I[1801,["177","static/chunks/app/layout-0a67afbe9573fe84.js"],"TooltipProvider"]
+5:I[7121,[],""]
+6:I[4581,[],""]
+:HL["/_next/static/css/76bd5e82ee660cbd.css","style"]
+0:{"rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/76bd5e82ee660cbd.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"h-full","children":["$","body",null,{"className":"min-h-full flex flex-col antialiased","suppressHydrationWarning":true,"children":[["$","$L2",null,{}],["$","$L3",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]}]}]]}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ynGIWoy0oqTR8acJvG7rK"}

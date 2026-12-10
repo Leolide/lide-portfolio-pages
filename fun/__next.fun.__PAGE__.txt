@@ -1,0 +1,8 @@
+1:"$Sreact.fragment"
+2:I[492,["199","static/chunks/199-b7b904bf4ea73ab8.js","111","static/chunks/111-ba89e95a12f687de.js","292","static/chunks/app/fun/page-f994742fa139dc95.js"],"Navbar"]
+3:I[9559,["199","static/chunks/199-b7b904bf4ea73ab8.js","111","static/chunks/111-ba89e95a12f687de.js","292","static/chunks/app/fun/page-f994742fa139dc95.js"],"default"]
+4:I[484,[],"OutletBoundary"]
+5:"$Sreact.suspense"
+:HL["https://fonts.googleapis.com/css2?family=Mansalva&family=Cormorant+Upright:wght@400;500;600&family=Chiron+GoRound+TC:wght@300;400;500;700&family=Permanent+Marker&family=Liu+Jian+Mao+Cao&display=swap","style"]
+0:{"rsc":["$","$1","c",{"children":[[["$","link",null,{"rel":"stylesheet","href":"https://fonts.googleapis.com/css2?family=Mansalva&family=Cormorant+Upright:wght@400;500;600&family=Chiron+GoRound+TC:wght@300;400;500;700&family=Permanent+Marker&family=Liu+Jian+Mao+Cao&display=swap"}],["$","$L2",null,{"variant":"overlay"}],["$","$L3",null,{}]],null,["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ynGIWoy0oqTR8acJvG7rK"}
+6:null
