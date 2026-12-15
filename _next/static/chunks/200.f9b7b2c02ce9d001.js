@@ -1,0 +1,9 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[200],{1819:(e,t,n)=>{n.r(t),n.d(t,{default:()=>a});var s=n(5155),l=n(2115);let r=`
+  #logo, #spline-watermark,
+  a[href*="spline.design"], a[href*="splinetool"],
+  [id*="watermark"], [class*="watermark"], [class*="logo-badge"] {
+    display: none !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+  }
+`;function i(e){if(e.querySelector("#spline-badge-hide"))return;let t=document.createElement("style");t.id="spline-badge-hide",t.textContent=r,e.appendChild(t)}function a(){let e=(0,l.useRef)(null),[t,n]=(0,l.useState)(!1);return(0,l.useEffect)(()=>{let t,s,l,r,a,o=!1,d=document.createElement("script");return d.type="module",d.src="https://unpkg.com/@splinetool/viewer@1.9.82/build/spline-viewer.js",document.head.appendChild(d),d.onload=()=>{!o&&e.current&&((s=document.createElement("spline-viewer")).setAttribute("url","https://prod.spline.design/7CNqumqyYForOYJY/scene.splinecode"),s.setAttribute("loading","lazy"),s.style.cssText="width:100%;height:100%;display:block;",e.current.appendChild(s),(t=new MutationObserver(()=>{let e=s?.shadowRoot;e&&i(e)})).observe(s,{childList:!0,subtree:!0}),l=setInterval(()=>{let e=s?.shadowRoot;e&&(i(e),a=setTimeout(()=>{o||n(!0)},120),clearInterval(l))},80),r=setTimeout(()=>{o||n(!0),clearInterval(l)},4e3))},()=>{o=!0,l&&clearInterval(l),r&&clearTimeout(r),a&&clearTimeout(a),t?.disconnect(),s?.remove(),d.remove()}},[]),(0,s.jsxs)("div",{className:"absolute inset-0 overflow-hidden","aria-hidden":"true",children:[(0,s.jsx)("div",{ref:e,className:"w-full h-full transition-opacity duration-700",style:{opacity:+!!t}}),(0,s.jsx)("div",{className:"absolute inset-0 pointer-events-none",style:{background:"linear-gradient(to right, #010102 0%, #010102 28%, transparent 62%)"}}),(0,s.jsx)("div",{className:"absolute bottom-0 left-0 pointer-events-none",style:{width:200,height:56,background:"#010102"}})]})}}}]);
